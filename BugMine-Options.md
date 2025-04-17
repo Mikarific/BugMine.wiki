@@ -38,7 +38,7 @@ Gives the No Drops mine ingredient an unlock condition. According to etanaratsas
 Stops you from freezing your client by doing Ctrl+Q on a mine ingredient in the Mine Crafter.  
 * Command: `/bugmine preventCtrlQFreeze <value>`
 * Category: `BUGFIX`
-* Installation Side: `CLIENT`
+* Installation Side: `CLIENT`, `SERVER`
 * Default Value: `true`
   
 ## Prevent Ingredient Swapping
