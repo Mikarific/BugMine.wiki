@@ -75,3 +75,10 @@ Makes the "Rabbits" mine ingredient spawn rabbits instead of parrots.
 * Category: `BUGFIX`
 * Installation Side: `SERVER`
 * Default Value: `true`
+  
+## Wither Skeletons Not Zombified Piglins
+Changes the icon for the Wither Skeleton mine ingredient to a Wither Skeleton Spawn Egg, not a Zombified Piglin Spawn Egg.
+* Command: `/bugmine witherSkeletonsNotZombifiedPiglins <value>`
+* Category: `BUGFIX`
+* Installation Side: `CLIENT`
+* Default Value: `true`
