@@ -6,6 +6,13 @@ Allows the usage of Soul Link when your singleplayer world is open to LAN.
 * Installation Side: `CLIENT`
 * Default Value: `true`
   
+## Apply Level Biome Tags
+Adds biome tags to mine datapacks upon crafting the mine. This makes the "Dry Land" mine ingredient obtainable in normal mines, and makes structures able to spawn as intended.
+* Command: `/bugmine applyLevelBiomeTags <value>`
+* Category: `BUGFIX`
+* Installation Side: `SERVER`
+* Default Value: `true`
+  
 ## Functional Shields
 Restores the shield's ability to block attacks.  
 * Command: `/bugmine functionalShields <value>`
